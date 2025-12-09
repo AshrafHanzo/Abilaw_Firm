@@ -1,0 +1,218 @@
+.legal-precedence-page {
+    padding-top: 0;
+}
+
+.precedence-hero {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+    position: relative;
+    padding: 120px 0 60px;
+}
+
+.precedence-hero-content {
+    text-align: center;
+}
+
+.precedence-hero h1 {
+    font-size: 3rem;
+    color: var(--color-white);
+    margin-bottom: 0.8rem;
+    font-weight: 900;
+}
+
+.precedence-hero p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.achievements-section {
+    background: var(--color-black);
+    padding: 60px 0;
+}
+
+.achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.achievement-card {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 2rem 1.5rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(240, 212, 53, 0.2);
+    transition: all 0.4s ease;
+}
+
+.achievement-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 15px 50px rgba(240, 212, 53, 0.3);
+}
+
+.achievement-card h3 {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: 0.5rem;
+    font-weight: 900;
+}
+
+.achievement-card p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.cases-section {
+    background: var(--color-white);
+}
+
+.cases-timeline {
+    max-width: 900px;
+    margin: 3rem auto 0;
+}
+
+.case-item {
+    margin-bottom: 3rem;
+}
+
+.case-year span {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--color-primary) 0%, #ffd700 100%);
+    color: var(--color-black);
+    padding: 0.5rem 1.2rem;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    box-shadow: 0 5px 20px rgba(240, 212, 53, 0.3);
+    margin-bottom: 1rem;
+}
+
+.case-card {
+    background: var(--color-white);
+    padding: 2rem;
+    border-radius: 20px;
+    border: 2px solid #e8e8e8;
+    transition: all 0.4s ease;
+}
+
+.case-card:hover {
+    border-color: var(--color-primary);
+    box-shadow: 0 15px 50px rgba(240, 212, 53, 0.2);
+}
+
+.case-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--color-primary) 0%, #ffd700 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: var(--color-black);
+    margin-bottom: 1rem;
+}
+
+.case-category {
+    display: inline-block;
+    background: rgba(240, 212, 53, 0.1);
+    color: var(--color-primary);
+    padding: 0.4rem 1rem;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+}
+
+.case-card h3 {
+    font-size: 1.3rem;
+    color: var(--color-black);
+    margin-bottom: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.case-meta {
+    display: flex;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+.meta-item svg {
+    color: var(--color-primary);
+    font-size: 0.95rem;
+}
+
+.case-summary {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+}
+
+.case-outcome {
+    background: rgba(240, 212, 53, 0.05);
+    padding: 1rem;
+    border-radius: 12px;
+    border-left: 3px solid var(--color-primary);
+    margin-bottom: 1rem;
+}
+
+.outcome-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-primary);
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+.outcome-badge svg {
+    font-size: 1rem;
+}
+
+.case-outcome p {
+    color: #333;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.case-impact {
+    color: #666;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.case-impact strong {
+    color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+    .precedence-hero h1 {
+        font-size: 2rem;
+    }
+
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .case-card {
+        padding: 1.5rem;
+    }
+}
